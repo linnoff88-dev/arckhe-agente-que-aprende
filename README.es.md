@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](guia/assets/banner-es.jpg)](https://inematds.github.io/agente-que-aprende/guia/es/)
+[![agente-que-aprende](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/agente-que-aprende/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ agente-que-aprende es un kit de cuatro scripts en Python para quien trabaja con 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/agente-que-aprende/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/agente-que-aprende/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=bnLvmYcP4PI
 
@@ -33,7 +33,7 @@ El modelo es el mismo; lo que mejora es el sistema que lo rodea. Y la correcció
 | `hooks/fim-de-sessao.sh` | Hook SessionEnd: ejecuta la retrospectiva automáticamente al cerrar la sesión | automatización |
 | `modelos/` | Validador de pasos (genera lo que falta o se detiene), temporizador semanal del jardinero | — |
 
-Se integra con [SIL Loop R](https://github.com/inematds/sil-loop-r) (`--sil <projeto>`): las propuestas se agregan como ocurrencia + lección **propuesta**; solo se convierten en regla cuando tú lo decides.
+Se integra con [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r) (`--sil <projeto>`): las propuestas se agregan como ocurrencia + lección **propuesta**; solo se convierten en regla cuando tú lo decides.
 
 ## El proceso, de principio a fin
 
@@ -52,7 +52,7 @@ Se integra con [SIL Loop R](https://github.com/inematds/sil-loop-r) (`--sil <pro
 ## Para empezar
 
 ```bash
-git clone https://github.com/inematds/agente-que-aprende.git && cd agente-que-aprende
+git clone https://github.com/linnoff88-dev/agente-que-aprende.git && cd agente-que-aprende
 python3 -m unittest discover -s tests -v            # 10 testes, sem rede
 python3 degrau.py caminho/do/projeto/FALHAS.md      # o que subir de degrau neste projeto
 python3 jardineiro.py --raiz ~/projetos             # todos os projetos de uma vez

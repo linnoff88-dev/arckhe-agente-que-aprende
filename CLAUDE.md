@@ -8,7 +8,7 @@ Ferramentas: `retro.py`, `degrau.py`, `jardineiro.py`, `gancho.py` + `ganchos.js
 - `gancho.py` nunca pode travar a sessão por entrada estranha (sai 0).
 - Nada adota regra sozinho: o SIL recebe só ocorrência + lição proposta.
 - Dados de teste são fictícios. Nunca commitar relatórios reais (`jardim/`, `retro/`) nem nomes de terceiros.
-- Commits: autor `inematds <inematds@gmail.com>`. Guia em `guia/` (PT, `guia/en/`, `guia/es/`). README nos 3 idiomas; ao mudar o fluxo, atualizar "O processo, do início ao fim".
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`. Guia em `guia/` (PT, `guia/en/`, `guia/es/`). README nos 3 idiomas; ao mudar o fluxo, atualizar "O processo, do início ao fim".
 
 ## Self-learning
 

@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](guia/assets/banner-en.jpg)](https://inematds.github.io/agente-que-aprende/guia/en/)
+[![agente-que-aprende](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/agente-que-aprende/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ agente-que-aprende is a kit of four Python scripts for people who work with AI c
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://inematds.github.io/agente-que-aprende/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/agente-que-aprende/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=bnLvmYcP4PI
 
@@ -33,7 +33,7 @@ The model stays the same; what improves is the system around it. And the stronge
 | `hooks/fim-de-sessao.sh` | SessionEnd hook: runs the retrospective automatically when the session closes | automation |
 | `modelos/` | Step validator (generates what’s missing or stops), weekly gardener timer | — |
 
-Integrates with [SIL Loop R](https://github.com/inematds/sil-loop-r) (`--sil <projeto>`): proposals are added as an occurrence + **proposed** lesson; they only become a rule with your decision.
+Integrates with [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r) (`--sil <projeto>`): proposals are added as an occurrence + **proposed** lesson; they only become a rule with your decision.
 
 ## The process, from start to finish
 
@@ -52,7 +52,7 @@ Integrates with [SIL Loop R](https://github.com/inematds/sil-loop-r) (`--sil <pr
 ## Get started
 
 ```bash
-git clone https://github.com/inematds/agente-que-aprende.git && cd agente-que-aprende
+git clone https://github.com/linnoff88-dev/agente-que-aprende.git && cd agente-que-aprende
 python3 -m unittest discover -s tests -v            # 10 tests, no network
 python3 degrau.py caminho/do/projeto/FALHAS.md      # what to move up a level in this project
 python3 jardineiro.py --raiz ~/projetos             # all projects at once

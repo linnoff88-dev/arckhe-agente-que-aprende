@@ -4,7 +4,7 @@
 Uso:
   python3 retro.py <sessao.jsonl> [--saida retro.md] [--sil PROJETO] [--pergunta]
 - Lê a sessão do Claude Code (~/.claude/projects/<pasta>/<id>.jsonl) ou do Codex (~/.codex/sessions/.../rollout-*.jsonl).
-- Acha as CORREÇÕES do usuário ("não era isso", "de novo", "já falei", "errado"…) e os ERROS de ferramenta repetidos.
+- Acha as CORREçÕES do usuário ("não era isso", "de novo", "já falei", "errado"…) e os ERROS de ferramenta repetidos.
 - Para cada um, propõe o degrau certo (arquitetura > gancho/validador > teste > texto).
 - --sil: registra cada proposta como ocorrência + lição PROPOSTA no SIL Loop R (nada é adotado sem decisão humana).
 - --pergunta: imprime o pedido de retro para colar no agente ("o que deu errado aqui? …") com este resumo junto.

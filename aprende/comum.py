@@ -100,7 +100,7 @@ def vezes_citadas(texto):
 
 
 def agrupar(regs, limite=0.34):
-    """Grupos de registros parecidos (mesmo erro voltando). Índice invertido evita comparar tudo com tudo."""
+    """Grupos de registros parecidos (mesmo erro voltando). índice invertido evita comparar tudo com tudo."""
     toks = [tokens(r["texto"]) for r in regs]
     freq = {}
     for ts in toks:
