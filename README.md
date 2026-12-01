@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/)
+[![agente-que-aprende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
