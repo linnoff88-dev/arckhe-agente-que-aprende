@@ -7,7 +7,7 @@ mensagem volta para o agente (ele corrige e tenta de novo). Sem rede, sem modelo
 
 Instalar (settings.json do Claude Code):
   "hooks": {"PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command",
-            "command": "python3 /caminho/agente-que-aprende/gancho.py"}]}]}
+            "command": "python3 /caminho/arckhe-agente-que-aprende/gancho.py"}]}]}
 Testar uma regra:  echo '{"tool_name":"Bash","tool_input":{"command":"pkill -f x"}}' | python3 gancho.py ; echo $?
 Regras extras: variável AQA_GANCHOS=/caminho/outro.json (soma às do kit). Exemplos prontos em modelos/ganchos-exemplo.json."""
 import json
@@ -51,7 +51,7 @@ def main():
         return 0  # entrada estranha nunca trava a sessão
     r = checar(evento, regras())
     if r:
-        print(f"[agente-que-aprende/{r['id']}] {r['mensagem']}", file=sys.stderr)
+        print(f"[arckhe-agente-que-aprende/{r['id']}] {r['mensagem']}", file=sys.stderr)
         return 2
     return 0
 

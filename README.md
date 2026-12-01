@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/agente-que-aprende/guia/)
+[![agente-que-aprende](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O agente-que-aprende é um kit de quatro scripts em Python para quem trabalha co
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/agente-que-aprende/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=bnLvmYcP4PI
 
@@ -56,7 +56,7 @@ ocorrência + lição **proposta**; só viram regra com a sua decisão.
 ## Começar
 
 ```bash
-git clone https://github.com/linnoff88-dev/agente-que-aprende.git && cd agente-que-aprende
+git clone https://github.com/linnoff88-dev/arckhe-agente-que-aprende.git && cd agente-que-aprende
 python3 -m unittest discover -s tests -v            # 10 testes, sem rede
 python3 degrau.py caminho/do/projeto/FALHAS.md      # o que subir de degrau neste projeto
 python3 jardineiro.py --raiz ~/projetos             # todos os projetos de uma vez
@@ -67,8 +67,8 @@ Ligar no Claude Code (`~/.claude/settings.json`):
 
 ```json
 "hooks": {
-  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/agente-que-aprende/gancho.py"}]}],
-  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
+  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/arckhe-agente-que-aprende/gancho.py"}]}],
+  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/arckhe-agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
 }
 ```
 

@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/agente-que-aprende/guia/en/)
+[![agente-que-aprende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ agente-que-aprende is a kit of four Python scripts for people who work with AI c
 
 ## 📖 Usage guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/agente-que-aprende/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=bnLvmYcP4PI
 
@@ -52,7 +52,7 @@ Integrates with [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r) (`--si
 ## Get started
 
 ```bash
-git clone https://github.com/linnoff88-dev/agente-que-aprende.git && cd agente-que-aprende
+git clone https://github.com/linnoff88-dev/arckhe-agente-que-aprende.git && cd agente-que-aprende
 python3 -m unittest discover -s tests -v            # 10 tests, no network
 python3 degrau.py caminho/do/projeto/FALHAS.md      # what to move up a level in this project
 python3 jardineiro.py --raiz ~/projetos             # all projects at once
@@ -63,8 +63,8 @@ Connect to Claude Code (`~/.claude/settings.json`):
 
 ```json
 "hooks": {
-  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/agente-que-aprende/gancho.py"}]}],
-  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
+  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/arckhe-agente-que-aprende/gancho.py"}]}],
+  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/arckhe-agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
 }
 ```
 

@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>agente-que-aprende — the mistake that comes back becomes a guard</title>
 <meta name="description" content="A Python kit for Claude Code and Codex: end-of-session retros, a ranking of recurring mistakes, and hooks that block commands that have already gone wrong. No API.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/agente-que-aprende/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/agente-que-aprende/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/agente-que-aprende/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -107,9 +108,9 @@
   <a class="brand" href="#top"><span class="emoji">🪜</span> agente-que-aprende</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="arckhe" href="https://linnoff88-dev.github.io" target="_blank" rel="noopener">ARCKHé AI.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://arckhe.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -119,7 +120,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/agente-que-aprende" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-agente-que-aprende" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,10 +133,10 @@
       <p class="lead">Your agent makes a mistake, you correct it, and tomorrow it makes the same one again. This kit finds where you corrected the agent, finds the mistake that keeps recurring — even in another project — and turns the lesson into a hook, validator, or test the model can't skip.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/agente-que-aprende" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-agente-que-aprende" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: agente-que-aprende — the mistake that comes back becomes a guard"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: agente-que-aprende — the mistake that comes back becomes a guard"></figure>
   </div>
 </header>
 
@@ -148,7 +149,7 @@
   <span class="chip">Video</span>
   <h2>Watch the explainer</h2>
   <p class="sub">The project explained in a few minutes.</p>
-  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/bnLvmYcP4PI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/bnLvmYcP4PI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -156,7 +157,7 @@
   <span class="chip">What it is</span>
   <h2>The model stays the same. The system around it gets better.</h2>
   <p class="sub">A written rule is the weakest correction: the model can skip it. The order of strength is <strong>architecture</strong> (the mistake becomes impossible) &gt; <strong>hook/validator</strong> (blocks it) &gt; <strong>test</strong> (catches it) &gt; <strong>checklist</strong> &gt; <strong>prose</strong>.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="The kit's six parts: retro, climb a rung, gardener, hook, validator, and SIL Loop R" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="The kit's six parts: retro, climb a rung, gardener, hook, validator, and SIL Loop R" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔁 One-minute retro</h3><p><code>retro.py</code> reads the session and lists every time you corrected the agent and every tool error that repeated, with the suggested rung. It runs on its own when the session closes.</p></div>
     <div class="card"><h3>🪜 Climb a rung</h3><p><code>degrau.py</code> and <code>jardineiro.py</code> read FALHAS and LESSONS, group the same mistake written in different ways, and show what is still only prose and keeps recurring.</p></div>
@@ -206,7 +207,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Download and test</h3>
     <p>The 10 tests check table parsing, the retro, the hook, and the SIL integration.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/agente-que-aprende.git</span> && <span class="k">cd</span> agente-que-aprende
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-agente-que-aprende.git</span> && <span class="k">cd</span> agente-que-aprende
 <span class="k">python3</span> -m unittest discover -s tests -v   <span class="c"># OK</span></pre>
   </div></div>
 
@@ -243,10 +244,10 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Turn it on in Claude Code</h3>
-    <p>In <code>~/.claude/settings.json</code>: the hook before every Bash command and the retro when the session closes (reports in <code>~/.local/share/agente-que-aprende/retro/</code>, only when there was a correction or a repeated error).</p>
+    <p>In <code>~/.claude/settings.json</code>: the hook before every Bash command and the retro when the session closes (reports in <code>~/.local/share/arckhe-agente-que-aprende/retro/</code>, only when there was a correction or a repeated error).</p>
 <pre>"hooks": {
-  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/agente-que-aprende/gancho.py"}]}],
-  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
+  "PreToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 /caminho/arckhe-agente-que-aprende/gancho.py"}]}],
+  "SessionEnd": [{"hooks": [{"type": "command", "command": "bash /caminho/arckhe-agente-que-aprende/hooks/fim-de-sessao.sh"}]}]
 }</pre>
   </div></div>
 
@@ -268,7 +269,7 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Examples</span>
   <h2>What it found on the first pass</h2>
-  <p class="sub">Run on ARCKHé AI's real records on Nov 7, 2026: 196 failure and lesson files, 1,880 records, in under 1 second.</p>
+  <p class="sub">Run on ARCKHÉ AI's real records on Nov 7, 2026: 196 failure and lesson files, 1,880 records, in under 1 second.</p>
   <div class="grid g3">
     <div class="card"><h3>10% is the same mistake again</h3><p>180 records in 84 repetition groups; 57 groups cross projects — the mistake just moved house.</p></div>
     <div class="card"><h3>pkill -f: 7× in 6 projects</h3><p>Killing a process by pattern killed the shell itself. Each time it became a line of prose. Now it's the <code>pkill-f</code> hook: the command is blocked on the spot, with the right way in the message.</p></div>
@@ -294,8 +295,8 @@
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Claude Code hooks</div><div class="pill">SIL Loop R</div>
     <p style="margin-top:18px">agente-que-aprende · open kit, MIT license ·
-      <a href="https://github.com/linnoff88-dev/agente-que-aprende">linnoff88-dev/agente-que-aprende</a> ·
-      <a href="https://linnoff88-dev.github.io">ARCKHé AI.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/arckhe-agente-que-aprende">linnoff88-dev/agente-que-aprende</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-agente-que-aprende">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
