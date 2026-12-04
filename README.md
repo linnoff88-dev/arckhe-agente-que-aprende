@@ -36,7 +36,7 @@ O modelo é o mesmo; o que melhora é o sistema em volta dele. E a correção ma
 | `hooks/fim-de-sessao.sh` | Hook SessionEnd: roda a retro sozinho quando a sessão fecha | automação |
 | `modelos/` | Validador de passo (gera o que falta ou para), timer semanal do jardineiro, exemplos de ganchos (`ganchos-exemplo.json`) | — |
 
-Integra com o [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r) (`--sil <projeto>`): as propostas entram como
+Integra com o [SIL Loop R](https://github.com/linnoff88-dev/arckhe-sil-loop-r) (`--sil <projeto>`): as propostas entram como
 ocorrência + lição **proposta**; só viram regra com a sua decisão.
 
 ## O processo, do início ao fim

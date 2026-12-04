@@ -1,6 +1,6 @@
 # agente-que-aprende
 
-[![agente-que-aprende](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/es/)
+[![agente-que-aprende](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/)](https://linnoff88-dev.github.io/arckhe-agente-que-aprende/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -33,7 +33,7 @@ El modelo es el mismo; lo que mejora es el sistema que lo rodea. Y la correcció
 | `hooks/fim-de-sessao.sh` | Hook SessionEnd: ejecuta la retrospectiva automáticamente al cerrar la sesión | automatización |
 | `modelos/` | Validador de pasos (genera lo que falta o se detiene), temporizador semanal del jardinero | — |
 
-Se integra con [SIL Loop R](https://github.com/linnoff88-dev/sil-loop-r) (`--sil <projeto>`): las propuestas se agregan como ocurrencia + lección **propuesta**; solo se convierten en regla cuando tú lo decides.
+Se integra con [SIL Loop R](https://github.com/linnoff88-dev/arckhe-sil-loop-r) (`--sil <projeto>`): las propuestas se agregan como ocurrencia + lección **propuesta**; solo se convierten en regla cuando tú lo decides.
 
 ## El proceso, de principio a fin
 
